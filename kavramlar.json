@@ -1,0 +1,122 @@
+[
+  {
+    "id": 1,
+    "terim": "HTTP",
+    "ingilizce": "HyperText Transfer Protocol",
+    "hafta": 3,
+    "tanim": "İnternet üzerinde istemci ve sunucu arasında veri alışverişini sağlamakla görevli olan iletişim protokolüdür.",
+    "ornek": "Adres çubuğuna gitmek istediğim adresi yazınca tarayıcı sunucuya istek gönderir. Sunucu da 200 OK cevabıyla birlikte sayfayı gönderir."
+  },
+  {
+    "id": 2,
+    "terim": "Durum Kodu",
+    "ingilizce": "Status Code",
+    "hafta": 3,
+    "tanim": "Bir istemcinin sunucuya gönderdiği isteğin sonucunu, varsa problemi anlatan 3 haneli sayılardır. Bu sayılar 2xx yani başarılı, 3xx yani yönlendirme, 4xx istemci hatası ve 5xx sunucu hatası olarak ifade edilir.",
+    "ornek": "Mesela bir adrese gitmek istediğimizde 200 OK kodu gelirse internet sitesine sorunsuz bir şekilde girebiliriz."
+  },
+  {
+    "id": 3,
+    "terim": "DNS",
+    "ingilizce": "Domain Name System",
+    "hafta": 3,
+    "tanim": "DNS, insanların aklında tutabildiği bozok.edu.tr gibi adresleri tarayıcının anlayabileceği IP adresine dönüştürür ki tarayıcı o IP adresindeki sunucuya HTTP isteği gönderebilsin.",
+    "ornek": "DNS aslında bir telefon rehberi gibidir. Sen aramak istediğin kişinin ismini bilirsin ve numarasını öğrenmek için rehbere bakarsın. Rehber, o kişinin hangi telefon numarasına sahip olduğunu belirtir ve sen o numarayı arayıp o kişiyle iletişime geçersin."
+  },
+  {
+    "id": 4,
+    "terim": "Git",
+    "ingilizce": "Git",
+    "hafta": 4,
+    "tanim": "Git bir sürüm kontrol sistemidir. Git, projelerin geliştirilme aşamasında her güncelleme ve yenilikte yapılan değişiklikleri belirterek geliştirme sürecinizin daha düzenli ve anlaşılır olmasını sağlar.",
+    "ornek": "Mesela bir uygulama geliştirirken bir final build'i çıkardınız ama sonra build'de bir hata olduğunu fark ettiniz. Yeni bir güncelleme yaptınız, bu da final build 2 oldu. İşte böyle durumlarda Git, güncelleme geçmişinin daha düzenli ve anlaşılır olmasını sağlar."
+  },
+  {
+    "id": 5,
+    "terim": "Commit",
+    "ingilizce": "Commit",
+    "hafta": 4,
+    "tanim": "Commit, projenizde yaptığınız değişiklikleri eski projenin üstüne direkt kaydetmek yerine, bu yeni sürümde neyin değiştiğini, ne zaman değiştiğini ve değişikliği yapan kullanıcı tarafından bırakılmış notları içerir. Yani kısacası commit'e daha düzenli bir kaydetme işlemi diyebiliriz.",
+    "ornek": "Mesela oyunlardaki kayıt sistemi gibi düşünebiliriz. Örneğin oyunda yeni bir kayıt aldığında eski kayıtta olmayan eşyalar yeni kayda kaydedilir. Bir sıkıntı çıktığında istediğin gibi eski kayda dönebilirsin ve kaydına, durumlara veya eşyalara göre durumu anlatan bir başlık koyabilirsin."
+  },
+  {
+    "id": 6,
+    "terim": "Semantik Etiket",
+    "ingilizce": "Semantic Tag",
+    "hafta": 5,
+    "tanim": "Sayfadaki içeriğin sadece görünümünü değil, anlamını ve amacını, sayfanın yapısını daha anlaşılır kılmak için tarayıcıya ve arama motorlarına bildiren HTML etiketidir.",
+    "ornek": "Menü linkleri için <div> yerine <nav> semantik etiketini kullanmak sayfa yapısını daha anlaşılır ve anlamlı gösterir."
+  },
+  {
+    "id": 7,
+    "terim": "Kutu Modeli",
+    "ingilizce": "Box Model",
+    "hafta": 5,
+    "tanim": "HTML elementlerinin ekranda kapladığı alanı içerik, iç boşluk (padding), kenarlık (border) ve dış boşluk (margin) gibi katmanlarla hesaplayan CSS yapısıdır.",
+    "ornek": "Bir butonun içindeki yazıyı kendi ihtiyaçlarımıza göre kenarlardan uzaklaştırmak veya yakınlaştırmak gibi şeyler için padding kullanırız."
+  },
+  {
+    "id": 8,
+    "terim": "CSS Seçici",
+    "ingilizce": "CSS Selector",
+    "hafta": 5,
+    "tanim": "Stil kurallarının tam olarak hangi elemanlara, sınıflara vb. şeylere uygulanması gerektiğini hedefleyen tanımlayıcılardır.",
+    "ornek": "Sayfadaki tüm uyarı kutularını kırmızı yapmak istiyorsak '.uyari' sınıf seçicisini kullanırız ve bu sınıftaki elemanların kırmızı renkte olmasını belirtiriz."
+  },
+  {
+    "id": 9,
+    "terim": "Değişken",
+    "ingilizce": "Variable",
+    "hafta": 6,
+    "tanim": "Program çalışırken bazı verileri hafızada tutup ihtiyaç olduğunda onlara erişmek için ayrılmış alandır. Bu alana değişkene verilen isim ile erişilebilir ve değişkenin içindeki değer program çalışırken değişime uğrayabilir.",
+    "ornek": "Kullanıcının arama kutusuna yazdığı kelimeyi let arananKelime = 'DNS'; şeklinde bir değişkende saklayıp listede arama yaptırabiliriz."
+  },
+  {
+    "id": 10,
+    "terim": "Olay",
+    "ingilizce": "Event",
+    "hafta": 6,
+    "tanim": "Kullanıcının veya tarayıcının web sayfasında yaptığı tıklamalar, sayfa yenilemeleri veya tuşlamaların her birine olay denir. JavaScript tarafında da bu olayları dinleyip gerçekleştiği anda belirli fonksiyonları çalıştırarak sayfanın kullanıcıya anında tepki vermesini sağlarız.",
+    "ornek": "Arama kutusuna harf yazıldığında listeyi filtrelemek için 'input' veya 'keyup' olayını dinleriz."
+  },
+  {
+    "id": 11,
+    "terim": "JSON",
+    "ingilizce": "JavaScript Object Notation",
+    "hafta": 7,
+    "tanim": "Farklı sistemlerin ve programlama dillerinin birbirleriyle kolayca veri alışverişi yapabilmesini sağlayan, hem bilgisayarın hem de bizim bakınca rahatça okuyabildiğimiz metin tabanlı bir veri formatıdır. Yani kısacası verileri anahtar ve değer ikilileri hâlinde düzenli bir şekilde saklama biçimi diyebiliriz.",
+    "ornek": "Mesela şu an ödev için hazırladığımız kavramlar.json dosyası buna tam bir örnektir. Her kavramın terim, hafta ve tanım gibi bilgilerini düzenli bir yapıda tutuyoruz ki ileride sayfamıza çekip gösterebilelim."
+  },
+  {
+    "id": 12,
+    "terim": "Fetch API",
+    "ingilizce": "Fetch",
+    "hafta": 7,
+    "tanim": "JavaScript kullanarak arka planda sunuculara istek atmamızı ve sayfayı baştan sona yenilemeye gerek kalmadan dışarıdan veri çekmemizi sağlayan yapıdır. Bu sayede sayfa açık dururken bile sunucudan güncel verileri alıp ekrana yansıtabiliriz.",
+    "ornek": "Örneğin final projesinde kavramlar.json dosyasının içindeki verileri okuyup web sitemizdeki kartların içine yerleştirmek istediğimizde fetch() fonksiyonunu kullanarak bu verileri sayfamıza çekeceğiz."
+  },
+  {
+    "id": 13,
+    "terim": "Asenkron Programlama",
+    "ingilizce": "Asynchronous Programming",
+    "hafta": 7,
+    "tanim": "Sunucudan veri çekme gibi biraz zaman alan işlemler gerçekleşirken programın geri kalanının donup beklemesini engelleyen, diğer işlerin arka planda akmaya devam etmesini sağlayan çalışma mantığıdır.",
+    "ornek": "Mesela bir sitede arama yaparken veya büyük bir dosya yüklenirken sayfanın kilitlenmemesi ve bizim o sırada sayfayı aşağı kaydırabilmemiz veya başka butonlara tıklayabilmemiz gibi düşünebiliriz."
+  },
+  {
+    "id": 14,
+    "terim": "Bileşen",
+    "ingilizce": "Component",
+    "hafta": 9,
+    "tanim": "Bir web sayfasının arayüzünü kendi içinde çalışan, bağımsız ve tekrar tekrar kullanılabilen küçük parçalara ayırma mantığıdır. Her defasında aynı kodları baştan yazmak yerine bir kalıp oluşturup onu farklı verilerle çoğaltmamızı sağlar.",
+    "ornek": "Mesela kavram sözlüğü sitemizdeki her bir kavram kartını tek bir bileşen olarak tasarlayabiliriz. Sonrasında 15 farklı kavram için 15 kere aynı HTML yapısını yazmak yerine bu kart kalıbını her kavram için tekrar kullanırız."
+  },
+  {
+    "id": 15,
+    "terim": "SPA",
+    "ingilizce": "Single Page Application",
+    "hafta": 9,
+    "tanim": "Kullanıcı site içinde farklı sayfalara veya menülere geçerken sunucudan her seferinde sıfırdan yeni bir HTML sayfası indirmek yerine, mevcut sayfa üzerinde sadece değişmesi gereken verileri güncelleyen web uygulaması türüdür.",
+    "ornek": "Örneğin Spotify veya Instagram'ın web sitesinde gezinirken başka bir menüye tıkladığımızda üstteki tarayıcı sekmesinin hiç yenilenmeden içeriğin anında değişmesi SPA yapısına güzel bir örnektir."
+  }
+]
