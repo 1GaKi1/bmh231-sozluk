@@ -30,55 +30,15 @@
         <button>Hafta 11</button>
     </nav>
 
-    <main class="kartlar">
+    <p id="durum">Kavramlar yükleniyor...</p>
 
-        <article class="kart">
-            <h2>HTTP <span class="ingilizce">HyperText Transfer Protocol</span></h2>
-            <p class="etiket">Hafta 3</p>
-            <p>İnternet üzerinde istemci ve sunucu arasında veri alışverişini sağlamakla görevli olan iletişim protokolüdür.</p>
-            <p class="ornek"><strong>Örnek:</strong> Adres çubuğuna gitmek istediğim adresi yazınca tarayıcı sunucuya istek gönderir. Sunucu da 200 OK cevabıyla birlikte sayfayı gönderir.</p>
-        </article>
-
-        <article class="kart">
-            <h2>DNS <span class="ingilizce">Domain Name System</span></h2>
-            <p class="etiket">Hafta 3</p>
-            <p>DNS, insanların aklında tutabildiği bozok.edu.tr gibi adresleri tarayıcının anlayabileceği IP adresine dönüştürür ki tarayıcı o IP adresindeki sunucuya HTTP isteği gönderebilsin.</p>
-            <p class="ornek"><strong>Örnek:</strong> DNS aslında bir telefon rehberi gibidir. Sen aramak istediğin kişinin ismini bilirsin ve numarasını öğrenmek için rehbere bakarsın. Rehber, o kişinin hangi telefon numarasına sahip olduğunu belirtir ve sen o numarayı arayıp o kişiyle iletişime geçersin.</p>
-        </article>
-
-        <article class="kart">
-            <h2>Semantik Etiket <span class="ingilizce">Semantic Tag</span></h2>
-            <p class="etiket">Hafta 5</p>
-            <p>Sayfadaki içeriğin sadece görünümünü değil, anlamını ve amacını, sayfanın yapısını daha anlaşılır kılmak için tarayıcıya ve arama motorlarına bildiren HTML etiketidir.</p>
-            <p class="ornek"><strong>Örnek:</strong> Menü linkleri için &lt;div&gt; yerine &lt;nav&gt; semantik etiketini kullanmak sayfa yapısını daha anlaşılır ve anlamlı gösterir.</p>
-        </article>
-
-        <article class="kart">
-            <h2>Kutu Modeli <span class="ingilizce">Box Model</span></h2>
-            <p class="etiket">Hafta 5</p>
-            <p>HTML elementlerinin ekranda kapladığı alanı içerik, iç boşluk (padding), kenarlık (border) ve dış boşluk (margin) gibi katmanlarla hesaplayan CSS yapısıdır.</p>
-            <p class="ornek"><strong>Örnek:</strong> Bir butonun içindeki yazıyı kendi ihtiyaçlarımıza göre kenarlardan uzaklaştırmak veya yakınlaştırmak gibi şeyler için padding kullanırız.</p>
-        </article>
-
-        <article class="kart">
-            <h2>JSON <span class="ingilizce">JavaScript Object Notation</span></h2>
-            <p class="etiket">Hafta 7</p>
-            <p>Farklı sistemlerin ve programlama dillerinin birbirleriyle kolayca veri alışverişi yapabilmesini sağlayan, hem bilgisayarın hem de bizim bakınca rahatça okuyabildiğimiz metin tabanlı bir veri formatıdır. Yani kısacası verileri anahtar ve değer ikilileri hâlinde düzenli bir şekilde saklama biçimi diyebiliriz.</p>
-            <p class="ornek"><strong>Örnek:</strong> Mesela şu an ödev için hazırladığımız kavramlar.json dosyası buna tam bir örnektir. Her kavramın terim, hafta ve tanım gibi bilgilerini düzenli bir yapıda tutuyoruz ki ileride sayfamıza çekip gösterebilelim.</p>
-        </article>
-
-        <article class="kart">
-            <h2>Fetch API <span class="ingilizce">Fetch</span></h2>
-            <p class="etiket">Hafta 7</p>
-            <p>JavaScript kullanarak arka planda sunuculara istek atmamızı ve sayfayı baştan sona yenilemeye gerek kalmadan dışarıdan veri çekmemizi sağlayan yapıdır. Bu sayede sayfa açık dururken bile sunucudan güncel verileri alıp ekrana yansıtabiliriz.</p>
-            <p class="ornek"><strong>Örnek:</strong> Örneğin final projesinde kavramlar.json dosyasının içindeki verileri okuyup web sitemizdeki kartların içine yerleştirmek istediğimizde fetch() fonksiyonunu kullanarak bu verileri sayfamıza çekeceğiz.</p>
-        </article>
-
+    <main class="kartlar" id="kartlar">
     </main>
 
     <footer>
         <p>BMH231 Web Programlama | Öğrenci No: 16008125028 | 2026</p>
     </footer>
 
+    <script src="betik.js" defer></script>
 </body>
 </html>
