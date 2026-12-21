@@ -8,13 +8,16 @@ body {
     line-height: 1.5;
     margin: 0;
     padding: 16px;
-    background-color: #e30713;
+    background-color: #f4f6f8;
     color: #222;
 }
 
 header {
     text-align: center;
     margin-bottom: 16px;
+    padding: 16px;
+    background-color: #e30713;
+    border-radius: 8px;
     color: white;
 }
 
@@ -27,7 +30,7 @@ header {
 }
 
 .arac-cubugu label {
-    color: white;
+    color: #222;
 }
 
 .arac-cubugu input {
@@ -86,5 +89,5 @@ header {
 footer {
     text-align: center;
     margin-top: 24px;
-    color: #ffffff;
+    color: #666;
 }
