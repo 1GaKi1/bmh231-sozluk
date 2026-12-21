@@ -118,5 +118,85 @@
     "hafta": 9,
     "tanim": "Kullanıcı site içinde farklı sayfalara veya menülere geçerken sunucudan her seferinde sıfırdan yeni bir HTML sayfası indirmek yerine, mevcut sayfa üzerinde sadece değişmesi gereken verileri güncelleyen web uygulaması türüdür.",
     "ornek": "Örneğin Spotify veya Instagram'ın web sitesinde gezinirken başka bir menüye tıkladığımızda üstteki tarayıcı sekmesinin hiç yenilenmeden içeriğin anında değişmesi SPA yapısına güzel bir örnektir."
+  },
+  {
+    "id": 16,
+    "terim": "Next.js",
+    "ingilizce": "Next.js",
+    "hafta": 10,
+    "tanim": "Next.js React'ın üstüne ekstra veya eksik özellikler ekleyen örneğin: derleme araçları, performans ayarları gibi araçları içeren sayfayı sunucuda hazırlayabilen bir metaframework'tür.",
+    "ornek": "Örneğin bir kitap sitesinde \"Sepete ekle\" butonu ve sepet sayacı tarayıcıda çalışır, kitap listesi gibi değişmeyen kısımlar ise sunucuda kalır. Böylece tarayıcıya giden kod azalır ve site hızlı kalır."
+  },
+  {
+    "id": 17,
+    "terim": "SSR",
+    "ingilizce": "Server-Side Rendering",
+    "hafta": 10,
+    "tanim": "Sunucu HTML'i her istekte hazırlayıp sayfayı doldurup tarayıcıya içi dolu HTML'i gönderir ve sayfa kullanıcıya gözükür. İlk içeriğin daha hızlı görünmesini sağlar.",
+    "ornek": "Örneğin haber siteleri gibi güncel kalması gereken sitelerde SSR, site her açıldığında sayfayı güncel bilgiyle hazırlar."
+  },
+  {
+    "id": 18,
+    "terim": "REST API",
+    "ingilizce": "Representational State Transfer API",
+    "hafta": 11,
+    "tanim": "Uygulamaların HTTP üzerinden kaynaklara bağlanıp veri çekmesini ya da değiştirmesini sağlayan, geçmişi aklında tutmayan ve genelde JSON dönen bir mimari yaklaşımdır.",
+    "ornek": "Örneğin bir restoran uygulamasında GET /yemek-menusu menüyü getirir; POST /siparis gönderilen JSON verisiyle masanın siparişini mutfağa iletir."
+  },
+  {
+    "id": 19,
+    "terim": "Node.js",
+    "ingilizce": "Node.js",
+    "hafta": 11,
+    "tanim": "JavaScript'i tarayıcıdan çıkarıp bilgisayarda/sunucuda çalıştıran, tek iş parçacığıyla ama beklemeden çok sayıda isteği aynı anda karşılayan ortamdır.",
+    "ornek": "Node.js, kantindeki tek görevli gibidir; birinin kahvesi demlenirken sıradakinin siparişini de alır, kahve hazır olunca teslim eder."
+  },
+  {
+    "id": 20,
+    "terim": "Flexbox",
+    "ingilizce": "Flexible Box Layout",
+    "hafta": 5,
+    "tanim": "CSS'te kutuları tek yönde (yatay ya da dikey) hizalamayı, aralarını açmayı ve ekrana göre esnetmeyi kolaylaştıran düzen sistemidir.",
+    "ornek": "Örneğin bir sitede logo sol üstte, giriş yapma düğmesi sağ üstte durur ve Flexbox bu ikisini aynı satırda hizalar."
+  },
+  {
+    "id": 21,
+    "terim": "Grid",
+    "ingilizce": "Grid Layout",
+    "hafta": 5,
+    "tanim": "CSS'te kutuları satır ve sütun olarak iki yönde aynı anda dizebilen düzen sistemidir. Flexbox gibi tek yöne bağlı kalmaz.",
+    "ornek": "Örneğin ana sayfada menü, yan panel, içerik alanı ve alt kısım var; Grid'le bunlara yer ayırınca her biri kendi karesinde duruyor, sayfa daralınca alta iniyor."
+  },
+  {
+    "id": 22,
+    "terim": "Duyarlı Tasarım",
+    "ingilizce": "Responsive Design",
+    "hafta": 5,
+    "tanim": "Web sayfasının farklı cihazlarda farklı ekran ölçülerine uyum sağlamasını sağlayan tasarım yaklaşımıdır.",
+    "ornek": "Örneğin yaptığımız sözlük sayfasına telefondan giren birinin ekranında sayfanın dizilişi o cihaza uyum gösterir."
+  },
+  {
+    "id": 23,
+    "terim": "IP Adresi",
+    "ingilizce": "Internet Protocol Address",
+    "hafta": 3,
+    "tanim": "İnternete erişimi olan her cihazın sahip olduğu, sayılardan oluşan kendine özel adrestir.",
+    "ornek": "Örneğin bir siteye girmek istediğimizde DNS o sitenin adresini IP adresine çevirir ve girmemizi sağlar."
+  },
+  {
+    "id": 24,
+    "terim": "Branch",
+    "ingilizce": "Branch",
+    "hafta": 4,
+    "tanim": "Git'te ana dal dışında yeni ve ayrı bir dal oluşturup farklı bir kopya üzerinde çalışmayı sağlayan, çalışma bitince ana dala merge edilen yapıdır.",
+    "ornek": "Örneğin bir oyunun modelleme kısmını ayrı bir branch'te yapıp modeller tamamlanınca ana projeye merge ederiz."
+  },
+  {
+    "id": 25,
+    "terim": "Fonksiyon",
+    "ingilizce": "Function",
+    "hafta": 6,
+    "tanim": "Bir kodu her seferinde tekrar yazmak yerine ismiyle çağırıp çalıştırmamızı sağlayan kod parçasıdır.",
+    "ornek": "Örneğin bir oyunda zıplama tuşuna her basıldığında kodu baştan yazmak yerine zıpla fonksiyonunu çağırırız."
   }
 ]
