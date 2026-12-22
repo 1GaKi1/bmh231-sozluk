@@ -3,6 +3,9 @@ let kavramlar =[];
 const durum = document.getElementById("durum");
 const kartlarAlani = document.getElementById("kartlar");
 
+const aramaKutusu = document.getElementById("ara");
+const sayac = document.getElementById("sayac");
+
 async function kavramlariYukle() {
     try {
         const yanit = await fetch("kavramlar.json");
@@ -18,6 +21,11 @@ async function kavramlariYukle() {
 }
 
 function kartlariCiz(liste){
+    if (liste.length === 0){
+        sayac.textContent = "Aramanıza uygun kavram yok.";
+    } else {
+        sayac.textContent = liste.length + " kavram gösteriliyor";
+    }
     kartlarAlani.innerHTML = "";
 
     for(const k of liste) {
@@ -47,5 +55,18 @@ function kartlariCiz(liste){
         kartlarAlani.appendChild(kart);
     }
 }
+
+function filtrele() {
+    const aranan = aramaKutusu.value.toLocaleLowerCase("tr");
+
+    const sonuc = kavramlar.filter(function (k) {
+        return k.terim.toLocaleLowerCase("tr").includes(aranan) ||
+        k.tanim.toLocaleLowerCase("tr").includes(aranan);
+    });
+
+    kartlariCiz(sonuc);
+}
+
+aramaKutusu.addEventListener("input", filtrele);
 
 kavramlariYukle();
