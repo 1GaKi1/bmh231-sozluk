@@ -53,8 +53,20 @@ function kartlariCiz(liste){
         const ornek = document.createElement("p");
         ornek.className = "ornek";
         ornek.textContent = "Örnek: " + k.ornek;
+        ornek.classList.add("gizli");
 
-        kart.append(baslik, etiket, tanim, ornek);
+        const ornekDugme = document.createElement("button");
+        ornekDugme.textContent = "Örneği göster";
+        ornekDugme.addEventListener("click", function () {
+            ornek.classList.toggle("gizli");
+            if(ornek.classList.contains("gizli")){
+                ornekDugme.textContent = "Örneği göster";
+            } else {
+                ornekDugme.textContent = "Örneği gizle";
+            }
+        });
+
+        kart.append(baslik, etiket, tanim,ornekDugme, ornek);
         kartlarAlani.appendChild(kart);
     }
 }

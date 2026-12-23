@@ -95,3 +95,6 @@ footer {
     background-color: #a5060e;
     color: white;
 }
+.gizli {
+    display: none;
+}
