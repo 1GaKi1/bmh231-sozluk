@@ -198,5 +198,45 @@
     "hafta": 6,
     "tanim": "Bir kodu her seferinde tekrar yazmak yerine ismiyle çağırıp çalıştırmamızı sağlayan kod parçasıdır.",
     "ornek": "Örneğin bir oyunda zıplama tuşuna her basıldığında kodu baştan yazmak yerine zıpla fonksiyonunu çağırırız."
+  },
+  {
+    "id": 26,
+    "terim": "Veritabanı Yönetim Sistemi",
+    "ingilizce": "Database Management System (DBMS)",
+    "hafta": 12,
+    "tanim": "Veritabanı yönetim sistemi, düzenli bir şekilde saklanan verilerin yönetimini ve kontrolünü sağlayan yazılımdır.",
+    "ornek": "Bir bankada yapılan para çekme ve yatırma işlemlerini kayıt altında tutmak gerekirse, kimin ne zaman ne kadar para çekip yatırdığı VTYS ile saklanabilir."
+  },
+  {
+    "id": 27,
+    "terim": "SQL",
+    "ingilizce": "Structured Query Language",
+    "hafta": 12,
+    "tanim": "SQL, veritabanıyla konuşmak için kullanılan bir dildir. Bu dil neredeyse İngilizce cümle gibi okunur, bu yüzden yazılması ve okunması daha kolaydır.",
+    "ornek": "Sözlükteki kavramlardan haftası 7 olanları listelemek için SELECT komutu kullanılır."
+  },
+  {
+    "id": 28,
+    "terim": "Birincil Anahtar",
+    "ingilizce": "Primary Key",
+    "hafta": 12,
+    "tanim": "Tablodaki satırları tek başına tanımlayabilen sütuna birincil anahtar denir ve bu anahtar tekrar edemez.",
+    "ornek": "Öğrenci numarası birincil anahtar olabilir, çünkü iki öğrencinin numarası aynı olamaz."
+  },
+  {
+    "id": 29,
+    "terim": "NoSQL",
+    "ingilizce": "NoSQL (Not only SQL)",
+    "hafta": 12,
+    "tanim": "Veriyi tablo dışında biçimlerde saklayan veritabanlarına verilen ortak addır. Bu veritabanlarında her kaydın farklı alanları olabilir.",
+    "ornek": "Bir e-ticaret sitesinde alanları birbirinden farklı birçok ürün olduğu için, bu ürünleri saklamak için NoSQL daha uygundur."
+  },
+  {
+    "id": 30,
+    "terim": "SQL Enjeksiyonu",
+    "ingilizce": "SQL Injection",
+    "hafta": 12,
+    "tanim": "Kullanıcıdan gelen metin hiçbir şekilde kontrol edilmeden doğrudan SQL komutunun içine yapıştırılırsa, kötü niyetli kişilerin komutu değiştirmesine izin vermiş oluruz. Bunu önlemek için kullanıcıdan gelen metin SQL komutuna elle eklenmemeli, bunun yerine parametreli sorgu veya ORM kullanılmalıdır.",
+    "ornek": "Birine sayıların arasında boşluk bırakılmış bir çek verilirse, kişi bu boşluğu kendi çıkarına kullanıp istediği kadar sayı ekleyerek çekin tutarını artırabilir."
   }
 ]
